@@ -11,7 +11,42 @@
 <description>Rambles about archaeological practice, open science, and collaboration
 </description>
 <generator>quarto-1.8.25</generator>
-<lastBuildDate>Wed, 10 Dec 2025 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>2026 in review</title>
+  <dc:creator>Zack Batist</dc:creator>
+  <link>https://zackbatist.info/posts/2026-12-26-2026-in-review.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>This has been a very eventful year for me, despite not achieving the kinds of outcomes that one would typically expect from being so productive. So here is a brief summary of things that I’ve been up to this year.</p>
+<p><strong>Main postdoc project:</strong> I finished all my interviews and continued on doing open and axial coding, writing analytic memos, and deriving some sort of synthesis. A draft for a paper is in progress, but writing has been a bit stalled since being preoccupied with other projects. I’ll have a preprint <a href="https://zackbatist.info/CITF-Postdoc/">on the project’s website</a> once it is submitted to a journal.</p>
+<p><strong>Analysis of CITF emails:</strong> We received funding to continue with analysis of email correspondence until mid-2028. We explored the possibility of expanding the corpus, have done a lot of data cleaning, and tested the utility of a few trained models, <a href="https://zackbatist.info/CITF-emails/notes/models/">with many more tests on the horizon too</a>. Check out our revised <a href="https://zackbatist.info/CITF-emails/notes/study-design/">study design</a> for details, if you’re interested.</p>
+<p><strong>Scoping review on research data sharing:</strong> I started working on a scoping review about barriers and facilitators relating to research data management. I did <a href="https://zackbatist.info/RDS-Review/analysis/00_search-development/00-search-development.html">extensive testing to develop a solid query</a> and we will be submitting our <a href="https://zackbatist.info/RDS-Review/research-protocol.html">protocol</a> to JMIR Research Protocols by the end of January. I’ll also be submitting a SSHRC Insight Development Grant to hopefully extend this into a broader research program.</p>
+<p><strong>BibVik:</strong> Julie Lund, Isak Roalkvam and I have made a huge amount of progress on our <a href="https://zackbatist.info/BibVik/analysis/">analysis of citation practices</a> among Viking Age archaeologists, and the first manuscript is currently underway at a swift pace, at least by the standard of a spare-time project. We also organized a <a href="https://zackbatist.info/BibVik/workshop.html">workshop</a> in Oslo, where we solicited input about what analysis of citational practices may and may not reveal about scholarly communities, especially in the domain we are examining. The gathering was quite small, yet satisfying, and hopefully our initial manuscript lives up to the participants’ expectations. Future work will examine citations’ rhetorical functions.</p>
+<p><strong>Digital archaeology maintainathon:</strong> I led the inaugural Digital Archaeology Maintainathon, a week-long event promoting good sustainable software development practices. Aside from <a href="https://sslarch.github.io/maintainathon/2026-recap.html">the outcomes</a> of work carried out throughout the week, the special interest group for Scientific Scripting Languages in Archaeology (<a href="(https://sslarch.github.io/)">SSLA</a>) collectively wrote numerous <a href="https://sslarch.github.io/maintainathon/resources/">practical guides</a> to enable better coding year-round. The community continues to write several new pages in preparation for the 2027 iteration, which will be held from January 18-22.</p>
+<p><strong>Digital archaeology mentorship program:</strong> With other members of the SSLA, I started planning a mentorship program that will integrate newer generations of archaeological coders into the established community of practice. Aside from helping mentees produce quality code, the program also explicitly supports reflection on learning and teaching research software development practices with AI looming in the background. We’re submitting a grant application to support this program, which, if successful, will make it a paid opportunity for both mentors and mentees.</p>
+<p>Some additional things:</p>
+<ul>
+<li>I <a href="https://zackbatist.info/inke-2026/">presented</a> at the Implementing New Knowledge Environments (INKE) 2026 gathering about how we determine where we draw the line regarding legitimate uses of AI.</li>
+<li>I helped out with the <a href="https://ai4ph-hrtp.ca/">AI for Public Health symposium</a>.</li>
+<li>I submitted <a href="https://zackbatist.info/CMDC/proposal.html">a proposal</a> to create a directory of Canadian metaresearch initiatives, which was ultimately not selected to be developed further.</li>
+<li>I gave <a href="https://zackbatist.info/ai-peer-review/">a presentation</a> about AI and peer review for the the <a href="https://ianarawjo.github.io/mila-hcai/">Human-Centered AI Reading Group</a> at Mila / Québec Artificial Intelligence Institute.</li>
+<li>I gave another guest lecture for Ilja Frissen’s Digital Curation class <a href="https://zackbatist.info/INFS649-DigitalCuration/2026/">about issues with open science</a>.</li>
+<li>I created <a href="https://zackbatist.info/data-work-game/">a series of small interactive role-playing games</a> about archaeological data work, drawn from dissertation.</li>
+<li>I <a href="https://sites.google.com/york.ac.uk/dah-lab/lectures?authuser=0#h.p7dq7lkozr9r">presented</a> my dissertation research for the Digital Archaeology and Heritage Lab Digital Lunch Series at the University of York.</li>
+</ul>
+
+
+
+ ]]></description>
+  <category>status update</category>
+  <guid>https://zackbatist.info/posts/2026-12-26-2026-in-review.html</guid>
+  <pubDate>Sat, 26 Dec 2026 05:00:00 GMT</pubDate>
+</item>
 <item>
   <title>A few new papers from 2025</title>
   <dc:creator>Zack Batist</dc:creator>
