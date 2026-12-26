@@ -4,3 +4,9 @@ title-block-banner: false
 bibliography: ../zack.bib
 csl: ../assets/chicago-author-date.csl
 citation: false
+format:
+  html:
+    page-layout: article
+    css: ../assets/styles.css
+    grid:
+      body-width: 1100px
